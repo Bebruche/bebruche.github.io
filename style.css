@@ -15,6 +15,21 @@ body {
 
 a { color: inherit; text-decoration: none; }
 
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+body.menu-open {
+    overflow: hidden;
+}
+
+section[id] {
+    scroll-margin-top: 76px;
+}
+
 header {
     position: sticky;
     top: 0;
@@ -152,20 +167,45 @@ header {
     text-transform: uppercase;
 }
 
-.btn-primary {
-    padding: 10px 18px;
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 22px;
     border-radius: 999px;
     border: 1px solid var(--accent);
-    background: var(--accent);
-    color: #fff;
-    font-size: 14px;
+    font-size: 13px;
+    font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.08em;
     cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, filter 0.2s ease;
+}
+
+.btn-primary {
+    background: var(--accent);
+    color: #fff;
 }
 
 .btn-primary:hover {
     filter: brightness(0.95);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--dark);
+}
+
+.btn-outline:hover {
+    background: var(--accent);
+    color: #fff;
+}
+
+.hero-actions,
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
 .hero {
@@ -264,6 +304,9 @@ section {
     border-radius: 18px;
     padding: 18px 18px 20px;
     border: 1px solid rgba(0,0,0,0.04);
+}
+
+html.js .card {
     opacity: 0;
     transform: translateY(20px);
 }
@@ -303,6 +346,9 @@ section {
     min-height: 170px;
     background: #ddd;
     cursor: pointer;
+}
+
+html.js .portfolio-item {
     opacity: 0;
     transform: translateY(20px);
 }
@@ -384,6 +430,40 @@ section {
     color: var(--dark);
 }
 
+a.contact-value:hover,
+.contact-links a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin-top: 4px;
+}
+
+.contact-links a {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.map-link {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dark);
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 2px;
+}
+
+.map-link:hover {
+    color: var(--accent);
+}
+
 /* АДАПТИВНАЯ КАРТА */
 .map-container {
     position: relative;
@@ -440,6 +520,23 @@ footer {
     to { 
         opacity: 1; 
         transform: translateY(0); 
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    html.js .card,
+    html.js .portfolio-item {
+        opacity: 1;
+        transform: none;
     }
 }
 
@@ -518,8 +615,8 @@ footer {
     }
 
     .tag {
-        font-size: 10px;
-        padding: 4px 10px;
+        font-size: 11px;
+        padding: 5px 10px;
     }
 
     .grid-3,
@@ -564,8 +661,13 @@ footer {
     }
 
     .tag {
-        font-size: 9px;
-        padding: 3px 8px;
+        font-size: 10px;
+        padding: 4px 8px;
+    }
+
+    .btn {
+        padding: 11px 18px;
+        font-size: 12px;
     }
 
     .card {

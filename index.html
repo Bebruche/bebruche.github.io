@@ -6,7 +6,9 @@
     <title>Золотая нить — швейное ателье в Борисове</title>
     <meta name="description" content="Швейное ателье «Золотая нить» в Борисове: индивидуальный пошив, ремонт и подгонка одежды по фигуре, работа с кожей и мехом, пошив штор. Адрес: г. Борисов, ул. Дзержинского 79, Старый город. Тел. +375 (29) 123-72-75." />
     <meta name="application-name" content="Золотая нить" />
+    <meta name="theme-color" content="#f6f1e9" />
     <link rel="canonical" href="https://bebruche.github.io/" />
+    <script>document.documentElement.classList.add('js');</script>
     <meta name="google-site-verification" content="26pZBgQB0u_vOc2boAcHRkhoS5OKqoOf1SZx2e_WY70" />
 
     <!-- Иконка сайта -->
@@ -68,19 +70,21 @@
         <div class="logo"><span>Золотая</span> нить</div>
         <nav class="nav-links">
             <a href="#services">Услуги</a>
-            <a href="#portfolio">Почему мы</a>
+            <a href="#route">Как добраться</a>
+            <a href="#why">Почему мы</a>
             <a href="#about">О нас</a>
             <a href="#contacts">Контакты</a>
         </nav>
-        <button class="menu-toggle" id="menuToggle">
+        <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="navMobile">
             <span></span>
             <span></span>
             <span></span>
         </button>
     </div>
-    <nav class="nav-mobile" id="navMobile">
+    <nav class="nav-mobile" id="navMobile" aria-hidden="true">
         <a href="#services">Услуги</a>
-        <a href="#portfolio">Почему мы</a>
+        <a href="#route">Как добраться</a>
+        <a href="#why">Почему мы</a>
         <a href="#about">О нас</a>
         <a href="#contacts">Контакты</a>
     </nav>
@@ -94,13 +98,17 @@
             <div>
                 <h1 class="hero-title">Швейное ателье в Борисове</h1>
                 <p class="hero-subtitle">
-                    Индивидуальный пошив, ремонт и переделка одежды с идеальной посадкой.Гарантируем качество каждого шва.
+                    Индивидуальный пошив, ремонт и переделка одежды с идеальной посадкой. Гарантируем качество каждого шва.
                 </p>
                 <div class="hero-tags">
                     <span class="tag">Пошив на заказ</span>
                     <span class="tag">Ремонт и подгонка по фигуре</span>
                     <span class="tag">Работа с кожей, мехом</span>
                     <span class="tag">Пошив штор</span>
+                </div>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="tel:+375291237275">Позвонить</a>
+                    <a class="btn btn-outline" href="https://wa.me/375291237275?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D1%82%D1%8C%20%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%BF%D0%BE%D1%88%D0%B8%D0%B2%D0%B0" target="_blank" rel="noopener">Написать в WhatsApp</a>
                 </div>
             </div>
             <div class="hero-photo">
@@ -173,8 +181,8 @@
                     <p>
                         <span class="contact-label">Общественный транспорт:</span><br />
                         <span class="card-text">
-                            Маршрутные такси и автобусы, идущие в сторону Старого города: 1, 9, 9a, 11, 12, 12a, 23.. 
-                            От остановки "Рынок" минута ходьбы.
+                            Маршрутные такси и автобусы, идущие в сторону Старого города: 1, 9, 9А, 11, 12, 12А, 23.
+                            От остановки «Рынок» минута ходьбы.
                         </span>
                     </p>
                 </div>
@@ -182,19 +190,20 @@
                 <div class="contact-info">
                     <p class="contact-label">Карта:</p>
                     <div class="map-container">
-                        <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A73adfa63d458fe77f608e65c54ce64c213c72976f3959915b790c7b8792dcf4f&source=constructor" frameborder="0"></iframe>
+                        <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A73adfa63d458fe77f608e65c54ce64c213c72976f3959915b790c7b8792dcf4f&source=constructor" title="Ателье «Золотая нить» на карте: Борисов, ул. Дзержинского 79" loading="lazy"></iframe>
                     </div>
+                    <a class="map-link" href="https://yandex.by/maps/?text=%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%BE%D0%B2%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%2079" target="_blank" rel="noopener">Открыть в Яндекс.Картах →</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="portfolio">
+    <section id="why">
         <div class="container">
             <div class="section-head">
                 <h2 class="section-title">Почему выбирают «Золотую нить»</h2>
                 <p class="section-sub">
-                    Собираем на себе десятки отзывов от клиентов, которые возвращаются к нам с новыми идеями и вещами.
+                    Клиенты возвращаются к нам с новыми идеями и вещами и рекомендуют ателье близким.
                 </p>
             </div>
 
@@ -263,11 +272,17 @@
                         <span class="contact-value">г. Борисов, ул. Дзержинского 79, Старый город</span>
                     </p>
                     <p>
-                        <span class="contact-label">Телефон:</span><br />
-                        <span class="contact-value"><a href="tel:+375291237275">+375 (29) 123-72-75 Telegram, WhatsApp</a></span>
-                        <p>
-                        <span class="contact-value"><a href="tel:+375336043525">+375 (33) 604-35-25 Viber</a></span>
-                        </p>
+                        <span class="contact-label">Телефоны:</span><br />
+                        <a class="contact-value" href="tel:+375291237275">+375 (29) 123-72-75</a><br />
+                        <a class="contact-value" href="tel:+375336043525">+375 (33) 604-35-25</a>
+                    </p>
+                    <p>
+                        <span class="contact-label">Мессенджеры:</span><br />
+                        <span class="contact-links">
+                            <a href="https://wa.me/375291237275" target="_blank" rel="noopener">WhatsApp</a>
+                            <a href="https://t.me/+375291237275" target="_blank" rel="noopener">Telegram</a>
+                            <a href="viber://chat?number=%2B375336043525">Viber</a>
+                        </span>
                     </p>
                     <p>
                         <span class="contact-label">Время работы:</span><br />
@@ -277,24 +292,25 @@
 
                 <div class="contact-info">
                     <p>
-                        <span class="contact-label">Способы связи:</span><br />
-                        <span class="contact-value">WhatsApp, Telegram, Viber</span>
+                        <span class="contact-label">Удобный способ связи:</span><br />
+                        <span class="contact-value">Позвоните или напишите в мессенджер — ответим в рабочее время.</span>
                     </p>
-                    <p>
-                        <span class="contact-label">Дополнительная информация:</span><br />
-                        <span class="contact-value">По телефону или мессенджерам</span>
-                    </p>
+                    <div class="contact-actions">
+                        <a class="btn btn-primary" href="tel:+375291237275">Позвонить</a>
+                        <a class="btn btn-outline" href="https://t.me/+375291237275" target="_blank" rel="noopener">Telegram</a>
+                        <a class="btn btn-outline" href="https://wa.me/375291237275" target="_blank" rel="noopener">WhatsApp</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 </main>
 
-<button id="scroll-top" class="scroll-top">↑</button>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Наверх">↑</button>
 
 <footer>
     <div class="container">
-        © 2026 Ателье «Золотая нить». Все права защищены. г. Борисов
+        © <span id="year">2026</span> Ателье «Золотая нить». Все права защищены. г. Борисов
     </div>
 </footer>
 
